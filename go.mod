@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/pilinux/cryptoengine v0.1.16
 	github.com/sec51/convert v1.0.2
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/sync v0.25.0
 	rsc.io/qr v0.2.0
 )
