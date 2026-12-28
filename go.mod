@@ -3,7 +3,7 @@ module github.com/pilinux/twofactor
 go 1.26.0
 
 require (
-	github.com/pilinux/cryptoengine v0.1.17
+	github.com/pilinux/cryptoengine v0.1.18
 	github.com/sec51/convert v1.0.2
 	golang.org/x/crypto v0.62.0
 	golang.org/x/sync v0.25.0
